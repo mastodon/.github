@@ -21,9 +21,9 @@ Mastodon is where conversations happen - a free, open source social network, whe
 ## Recent news from the [project blog](https://blog.joinmastodon.org)
 
 <!-- BLOG-POST-LIST:START -->
+- :newspaper: [Improving portability on Mastodon](https://blog.joinmastodon.org/2026/12/improving-portability-on-mastodon/) - *2026-12-08*
 - :newspaper: [Mastodon 5.0](https://blog.joinmastodon.org/2026/12/mastodon-5.0/) - *2026-12-02*
 - :newspaper: [Mastodon 5.0 for Developers](https://blog.joinmastodon.org/2026/11/mastodon-5-0-for-devs/) - *2026-11-26*
-- :newspaper: [Trunk & Tidbits, October 2026](https://blog.joinmastodon.org/2026/11/trunk-tidbits-october-2026/) - *2026-11-24*
 <!-- BLOG-POST-LIST:END -->
 
 ## Contributing code (or reporting issues)
